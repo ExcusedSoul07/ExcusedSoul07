@@ -13,7 +13,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 # 💫 About Me:
-I’m a final-year Computer Science and Engineering undergraduate with a strong foundation in Python, Java, and cloud computing, and hands-on experience building real-world applications. I’ve worked extensively with AWS, Django, and data-driven Python tools like Pandas, Plotly, and Dash to develop scalable solutions and interactive dashboards. During my internship at Accenture, I built automation tools for data comparison across Excel, CSV, and databases, and designed analytics dashboards to visualize skill proficiency and insights. My projects span full-stack web development, AR/VR simulations using Unity, and cloud-based deployments, reflecting my interest in solving practical problems through clean architecture and efficient code. I’m passionate about learning new technologies, writing maintainable software, and turning ideas into impactful, user-focused solutions.
+CSE Grad. Trying to code.
 
 
 ## 🌐 Socials:
